@@ -1,0 +1,76 @@
+{
+  "heading": "G9_How to Write a Formal Letter",
+  "topics": [
+    {
+      "heading": "How to Write a Formal Letter",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "What is the meaning of the word \"momentous\"?"
+    ],
+    "options": [
+      { "text": "Something extremely important or significant." },
+      { "text": "To declare something to be untrue." },
+      { "text": "With hesitation or unwillingness." },
+      { "text": "A problem that cannot be solved." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Complete the sentence:<br>When the storm destroyed half the town, the mayor announced a ______ decision to rebuild the community centre before anything else."
+    ],
+    "options": [
+      { "text": "avouch" },
+      { "text": "alacrity" },
+      { "text": "momentous" },
+      { "text": "It's always darkest before the dawn" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "What does the proverb \"It’s always darkest before the dawn\" mean?"
+    ],
+    "options": [
+      { "text": "Success only comes to those who work the hardest." },
+      { "text": "The worst part of a situation often happens just before things improve." },
+      { "text": "Every problem can be solved with enough time." },
+      { "text": "Happiness is something that must be earned." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Complete the sentence:<br>Jacob accepted the unexpected responsibility with surprising ______, immediately organising the volunteers and setting tasks."
+    ],
+    "options": [
+      { "text": "alacrity" },
+      { "text": "momentous" },
+      { "text": "avouch" },
+      { "text": "However long the night, the dawn will break" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "What does \"avouch\" mean?"
+    ],
+    "options": [
+      { "text": "To affirm or declare confidently." },
+      { "text": "To act with great speed." },
+      { "text": "An event of extreme importance." },
+      { "text": "A situation that improves only after the worst moment." }
+    ],
+    "answer": 0
+  }
+]
+
+    }
+  ]
+}
